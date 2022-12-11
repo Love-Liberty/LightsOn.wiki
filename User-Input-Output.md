@@ -26,3 +26,4 @@ Much easier to code, but the earlier version was fully coded, but very large.
 
 Problems of c++ rules over comparing char literals and the difference between what was permitted on the Woki simulator compared to what isn't permitted in Visual Studio Code caused a lot of online searching for info.
 
+The simpler user IO code has been merged into the user editing file. Dec 11 2022
