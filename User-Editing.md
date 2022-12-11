@@ -41,4 +41,6 @@ Length of sunset
 
 Amount that a light flickers (to simulate movement inside the building)
 
+The user IO code has been merged into the editing file. It is now possible to select an LED, see the one selected illuminated while all others are off, to step through them to select one and then to move the hue of the led through the colorwheel from its initial hue and then select the new value which is stored. (Dec 11 2022)
 
+Lots more to do
