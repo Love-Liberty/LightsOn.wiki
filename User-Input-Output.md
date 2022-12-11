@@ -4,15 +4,15 @@ The 1602 LCD display has 16 columns (numbered 0 to 15 from left to right) and tw
 
 The hardware we are using incorporates 6 push button momentary contact switches. These are marked
 
-                  **Up**
+                  Up
 
-    **Select  Left     Right Reset**
+    Select  Left     Right Reset*
 
-                **Down**
+                Down
 
 The product is a standard Arduino 'shield' (A product that clips on top of an Arudino UNO with pins making direct connection.) However the shield cannot by used with this direct connection as the project needs access to some of the Arduino output pins to connect the lights. The lights are programmable LEDs.
 
-The User IO uses the Select, left, Up, Down & right buttons for navigation through menus and for accepting user commands. As the shield is not directly connected the Reset button could also be used, but as of 11 Dec it has not been used.
+The User IO uses the Select, left, Up, Down & right buttons for navigation through menus and for accepting user commands. As the shield is not directly connected the *Reset button could also be used, but as of 11 Dec it has not been used.
 
 The User IO part of the project just displays menus and responds to the user input. It does not carry out the commands. (The command performance is in the editing branch.)
 
