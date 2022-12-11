@@ -4,9 +4,11 @@ The 1602 LCD display has 16 columns (numbered 0 to 15 from left to right) and tw
 
 The hardware we are using incorporates 6 push button momentary contact switches. These are marked
 
-             Up
-Select  Left     Right Reset
-            Down
+                  **Up**
+
+    **Select  Left     Right Reset**
+
+                **Down**
 
 The product is a standard Arduino 'shield' (A product that clips on top of an Arudino UNO with pins making direct connection.) However the shield cannot by used with this direct connection as the project needs access to some of the Arduino output pins to connect the lights. The lights are programmable LEDs.
 
